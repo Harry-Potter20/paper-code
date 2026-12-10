@@ -1,0 +1,589 @@
+{
+ "n": {
+  "fold8_sr_red": 259,
+  "athletes": 182,
+  "train": 4686,
+  "train_green": 1077
+ },
+ "models": {
+  "ecgfounder": {
+   "methods": {
+    "M0": {
+     "thr": 0.96425,
+     "sens_fold8": 0.8996,
+     "sens_ptb_test": 0.8936,
+     "sens_chapman": 0.9713,
+     "fa_green_ptb_test": 0.4142,
+     "fa_normal_ptb_test": 0.1281,
+     "afa_norwegian": [
+      0.4615,
+      [
+       0.2692,
+       0.6538
+      ],
+      26
+     ],
+     "afa_pf12red": [
+      0.5385,
+      [
+       0.4315,
+       0.6429
+      ],
+      52
+     ],
+     "afa_pooled": [
+      0.5275,
+      [
+       0.4335,
+       0.6237
+      ],
+      78
+     ]
+    },
+    "M3_s0": {
+     "thr": 0.21068,
+     "sens_fold8": 0.8996,
+     "sens_ptb_test": 0.875,
+     "sens_chapman": 0.9807,
+     "fa_green_ptb_test": 0.1568,
+     "fa_normal_ptb_test": 0.0657,
+     "afa_norwegian": [
+      0.0385,
+      [
+       0.0,
+       0.1154
+      ],
+      26
+     ],
+     "afa_pf12red": [
+      0.1987,
+      [
+       0.1149,
+       0.2914
+      ],
+      52
+     ],
+     "afa_pooled": [
+      0.1758,
+      [
+       0.1027,
+       0.2541
+      ],
+      78
+     ]
+    },
+    "M3GP_s0": {
+     "thr": 0.65203,
+     "sens_fold8": 0.8996,
+     "sens_ptb_test": 0.8784,
+     "sens_chapman": 0.9687,
+     "fa_green_ptb_test": 0.7337,
+     "fa_normal_ptb_test": 0.11,
+     "afa_norwegian": [
+      0.5385,
+      [
+       0.3462,
+       0.7308
+      ],
+      26
+     ],
+     "afa_pf12red": [
+      0.7115,
+      [
+       0.6053,
+       0.8138
+      ],
+      52
+     ],
+     "afa_pooled": [
+      0.6868,
+      [
+       0.5882,
+       0.7789
+      ],
+      78
+     ]
+    },
+    "M3_s1": {
+     "thr": 0.20904,
+     "sens_fold8": 0.8996,
+     "sens_ptb_test": 0.8784,
+     "sens_chapman": 0.9747,
+     "fa_green_ptb_test": 0.142,
+     "fa_normal_ptb_test": 0.0657,
+     "afa_norwegian": [
+      0.0385,
+      [
+       0.0,
+       0.1154
+      ],
+      26
+     ],
+     "afa_pf12red": [
+      0.1795,
+      [
+       0.0993,
+       0.269
+      ],
+      52
+     ],
+     "afa_pooled": [
+      0.1593,
+      [
+       0.0904,
+       0.2349
+      ],
+      78
+     ]
+    },
+    "M3GP_s1": {
+     "thr": 0.66305,
+     "sens_fold8": 0.8996,
+     "sens_ptb_test": 0.8649,
+     "sens_chapman": 0.96,
+     "fa_green_ptb_test": 0.6982,
+     "fa_normal_ptb_test": 0.0969,
+     "afa_norwegian": [
+      0.5385,
+      [
+       0.3462,
+       0.7308
+      ],
+      26
+     ],
+     "afa_pf12red": [
+      0.7115,
+      [
+       0.609,
+       0.8101
+      ],
+      52
+     ],
+     "afa_pooled": [
+      0.6868,
+      [
+       0.5911,
+       0.7765
+      ],
+      78
+     ]
+    },
+    "M3_s2": {
+     "thr": 0.19692,
+     "sens_fold8": 0.8996,
+     "sens_ptb_test": 0.8801,
+     "sens_chapman": 0.986,
+     "fa_green_ptb_test": 0.1657,
+     "fa_normal_ptb_test": 0.0755,
+     "afa_norwegian": [
+      0.0769,
+      [
+       0.0,
+       0.1923
+      ],
+      26
+     ],
+     "afa_pf12red": [
+      0.2436,
+      [
+       0.1503,
+       0.3442
+      ],
+      52
+     ],
+     "afa_pooled": [
+      0.2198,
+      [
+       0.1371,
+       0.3054
+      ],
+      78
+     ]
+    },
+    "M3GP_s2": {
+     "thr": 0.60395,
+     "sens_fold8": 0.8996,
+     "sens_ptb_test": 0.8733,
+     "sens_chapman": 0.9673,
+     "fa_green_ptb_test": 0.6953,
+     "fa_normal_ptb_test": 0.1051,
+     "afa_norwegian": [
+      0.5,
+      [
+       0.3077,
+       0.6923
+      ],
+      26
+     ],
+     "afa_pf12red": [
+      0.7115,
+      [
+       0.6053,
+       0.8138
+      ],
+      52
+     ],
+     "afa_pooled": [
+      0.6813,
+      [
+       0.5829,
+       0.7727
+      ],
+      78
+     ]
+    }
+   },
+   "H1": {
+    "seed0": {
+     "afa_gp": 0.6868,
+     "afa_crit": 0.1758,
+     "diff_gp_minus_crit": [
+      0.511,
+      [
+       0.4152,
+       0.6136
+      ]
+     ],
+     "gp_vs_m0": [
+      0.1593,
+      [
+       0.0882,
+       0.2333
+      ]
+     ],
+     "PASS": true
+    },
+    "seed1": {
+     "afa_gp": 0.6868,
+     "afa_crit": 0.1593,
+     "diff_gp_minus_crit": [
+      0.5275,
+      [
+       0.4286,
+       0.6257
+      ]
+     ],
+     "gp_vs_m0": [
+      0.1593,
+      [
+       0.0895,
+       0.2315
+      ]
+     ],
+     "PASS": true
+    },
+    "seed2": {
+     "afa_gp": 0.6813,
+     "afa_crit": 0.2198,
+     "diff_gp_minus_crit": [
+      0.4615,
+      [
+       0.36,
+       0.5661
+      ]
+     ],
+     "gp_vs_m0": [
+      0.1538,
+      [
+       0.0825,
+       0.226
+      ]
+     ],
+     "PASS": true
+    }
+   },
+   "PRIMARY_PASS": true,
+   "ROBUST_ALL_SEEDS": true
+  },
+  "ecgfm": {
+   "methods": {
+    "M0": {
+     "thr": 0.52046,
+     "sens_fold8": 0.8996,
+     "sens_ptb_test": 0.902,
+     "sens_chapman": 0.97,
+     "fa_green_ptb_test": 0.7189,
+     "fa_normal_ptb_test": 0.5698,
+     "afa_norwegian": [
+      0.8077,
+      [
+       0.6538,
+       0.9615
+      ],
+      26
+     ],
+     "afa_pf12red": [
+      0.8397,
+      [
+       0.7654,
+       0.9107
+      ],
+      52
+     ],
+     "afa_pooled": [
+      0.8352,
+      [
+       0.7674,
+       0.896
+      ],
+      78
+     ]
+    },
+    "M3_s0": {
+     "thr": 0.181,
+     "sens_fold8": 0.8996,
+     "sens_ptb_test": 0.8902,
+     "sens_chapman": 0.982,
+     "fa_green_ptb_test": 0.1982,
+     "fa_normal_ptb_test": 0.1117,
+     "afa_norwegian": [
+      0.1154,
+      [
+       0.0,
+       0.2308
+      ],
+      26
+     ],
+     "afa_pf12red": [
+      0.3013,
+      [
+       0.2,
+       0.4051
+      ],
+      52
+     ],
+     "afa_pooled": [
+      0.2747,
+      [
+       0.1856,
+       0.367
+      ],
+      78
+     ]
+    },
+    "M3GP_s0": {
+     "thr": 0.5008,
+     "sens_fold8": 0.8996,
+     "sens_ptb_test": 0.8986,
+     "sens_chapman": 0.9873,
+     "fa_green_ptb_test": 0.6391,
+     "fa_normal_ptb_test": 0.1921,
+     "afa_norwegian": [
+      0.9615,
+      [
+       0.8846,
+       1.0
+      ],
+      26
+     ],
+     "afa_pf12red": [
+      0.8269,
+      [
+       0.7453,
+       0.8957
+      ],
+      52
+     ],
+     "afa_pooled": [
+      0.8462,
+      [
+       0.7754,
+       0.907
+      ],
+      78
+     ]
+    },
+    "M3_s1": {
+     "thr": 0.22579,
+     "sens_fold8": 0.8996,
+     "sens_ptb_test": 0.8801,
+     "sens_chapman": 0.9827,
+     "fa_green_ptb_test": 0.1982,
+     "fa_normal_ptb_test": 0.1117,
+     "afa_norwegian": [
+      0.1154,
+      [
+       0.0,
+       0.2317
+      ],
+      26
+     ],
+     "afa_pf12red": [
+      0.2949,
+      [
+       0.1925,
+       0.4099
+      ],
+      52
+     ],
+     "afa_pooled": [
+      0.2692,
+      [
+       0.1768,
+       0.3676
+      ],
+      78
+     ]
+    },
+    "M3GP_s1": {
+     "thr": 0.50404,
+     "sens_fold8": 0.8996,
+     "sens_ptb_test": 0.9122,
+     "sens_chapman": 0.9953,
+     "fa_green_ptb_test": 0.6686,
+     "fa_normal_ptb_test": 0.2463,
+     "afa_norwegian": [
+      0.9615,
+      [
+       0.8846,
+       1.0
+      ],
+      26
+     ],
+     "afa_pf12red": [
+      0.9167,
+      [
+       0.8563,
+       0.9671
+      ],
+      52
+     ],
+     "afa_pooled": [
+      0.9231,
+      [
+       0.8691,
+       0.9665
+      ],
+      78
+     ]
+    },
+    "M3_s2": {
+     "thr": 0.17465,
+     "sens_fold8": 0.8996,
+     "sens_ptb_test": 0.902,
+     "sens_chapman": 0.9847,
+     "fa_green_ptb_test": 0.2012,
+     "fa_normal_ptb_test": 0.1412,
+     "afa_norwegian": [
+      0.1538,
+      [
+       0.0385,
+       0.3077
+      ],
+      26
+     ],
+     "afa_pf12red": [
+      0.3013,
+      [
+       0.1986,
+       0.4127
+      ],
+      52
+     ],
+     "afa_pooled": [
+      0.2802,
+      [
+       0.1887,
+       0.3757
+      ],
+      78
+     ]
+    },
+    "M3GP_s2": {
+     "thr": 0.48294,
+     "sens_fold8": 0.8996,
+     "sens_ptb_test": 0.9088,
+     "sens_chapman": 0.9973,
+     "fa_green_ptb_test": 0.6657,
+     "fa_normal_ptb_test": 0.2512,
+     "afa_norwegian": [
+      0.9615,
+      [
+       0.8846,
+       1.0
+      ],
+      26
+     ],
+     "afa_pf12red": [
+      0.9359,
+      [
+       0.8774,
+       0.9815
+      ],
+      52
+     ],
+     "afa_pooled": [
+      0.9396,
+      [
+       0.8869,
+       0.9814
+      ],
+      78
+     ]
+    }
+   },
+   "H1": {
+    "seed0": {
+     "afa_gp": 0.8462,
+     "afa_crit": 0.2747,
+     "diff_gp_minus_crit": [
+      0.5714,
+      [
+       0.4762,
+       0.6684
+      ]
+     ],
+     "gp_vs_m0": [
+      0.011,
+      [
+       -0.0508,
+       0.0778
+      ]
+     ],
+     "PASS": true
+    },
+    "seed1": {
+     "afa_gp": 0.9231,
+     "afa_crit": 0.2692,
+     "diff_gp_minus_crit": [
+      0.6538,
+      [
+       0.5568,
+       0.7485
+      ]
+     ],
+     "gp_vs_m0": [
+      0.0879,
+      [
+       0.0357,
+       0.1467
+      ]
+     ],
+     "PASS": true
+    },
+    "seed2": {
+     "afa_gp": 0.9396,
+     "afa_crit": 0.2802,
+     "diff_gp_minus_crit": [
+      0.6593,
+      [
+       0.5611,
+       0.7558
+      ]
+     ],
+     "gp_vs_m0": [
+      0.1044,
+      [
+       0.0562,
+       0.1588
+      ]
+     ],
+     "PASS": true
+    }
+   },
+   "PRIMARY_PASS": true,
+   "ROBUST_ALL_SEEDS": true
+  }
+ },
+ "F6_PASS_BOTH": true
+}
